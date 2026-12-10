@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "KWin/WindowSwitcher",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "anugrahndy"
+            }
+        ],
+        "Description": "Radial wheel window switcher (eight slices, live preview, per-app accent colors)",
+        "Icon": "preferences-system-windows",
+        "Id": "org.anugrahndy.modernswitcher",
+        "License": "GPL-3.0-or-later",
+        "Name": "Modern Switcher",
+        "Version": "0.1.0",
+        "Website": "https://github.com/anugrandy/modern-switcher"
+    },
+    "X-Plasma-API": "declarativeappletscript"
+}
