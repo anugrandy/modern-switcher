@@ -3,7 +3,7 @@
 A radial (wheel-shaped) Alt+Tab window switcher for **KDE Plasma 6**.
 QML only: no C++, no KWin patching.
 
-<!-- Add screenshots here: ![Modern Switcher](screenshots/wheel.png) -->
+![Preview Task-Switcher](screenshots/preview1.png)
 
 ## Features
 
